@@ -1,0 +1,35 @@
+[package]
+name = "crypto-price-aggregator"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = { version = "0.7", features = ["ws"] }
+tokio = { version = "1", features = ["full"] }
+tower = "0.4"
+tower-http = { version = "0.5", features = ["cors", "trace"] }
+
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+reqwest = { version = "0.12", features = ["json"] }
+url = "2.5"
+
+anyhow = "1.0"
+thiserror = "1.0"
+
+dotenv = "0.15"
+
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.6", features = ["v4", "serde"] }
+
+dashmap = "5.5"
+parking_lot = "0.12"
+
+tower-governor = "0.2"
+
+[dev-dependencies]
+tokio-test = "0.4"
